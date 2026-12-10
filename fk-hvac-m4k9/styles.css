@@ -1208,7 +1208,7 @@ button { color: inherit; }
 .ghl-review-widget-shell {
   --ghl-widget-header-crop: 218px;
   position: relative;
-  min-height: 360px;
+  min-height: 230px;
   overflow: hidden;
   border: 1px solid #d8e3eb;
   border-radius: 22px;
@@ -1216,7 +1216,7 @@ button { color: inherit; }
   box-shadow: 0 18px 50px rgb(12 43 70 / .09);
 }
 .ghl-review-widget-mount {
-  min-height: 360px;
+  min-height: 230px;
   width: 100%;
   overflow: hidden;
 }
