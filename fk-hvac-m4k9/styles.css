@@ -1204,11 +1204,10 @@ button { color: inherit; }
 .reviews { background: #eceff2; }
 .review-card { border-color: #d2d9de; }
 
-/* Homepage v1.19 — summary-free GoHighLevel carousel; retain the page's single approved review heading */
+/* Homepage v1.20 — light GoHighLevel carousel; allow the official embed to set its natural height */
 .ghl-review-widget-shell {
-  --ghl-widget-header-crop: 218px;
   position: relative;
-  min-height: 230px;
+  min-height: 360px;
   overflow: hidden;
   border: 1px solid #d8e3eb;
   border-radius: 22px;
@@ -1216,7 +1215,7 @@ button { color: inherit; }
   box-shadow: 0 18px 50px rgb(12 43 70 / .09);
 }
 .ghl-review-widget-mount {
-  min-height: 230px;
+  min-height: 360px;
   width: 100%;
   overflow: hidden;
 }
@@ -1236,7 +1235,6 @@ button { color: inherit; }
   min-width: 100%;
   width: 100%;
   min-height: 360px;
-  margin-top: calc(-1 * var(--ghl-widget-header-crop));
   border: 0;
 }
 .ghl-review-widget-noscript { margin: 0; padding: 24px 38px; color: #607181; font-size: 16px; }
@@ -1247,11 +1245,10 @@ button { color: inherit; }
 }
 
 @media (max-width: 600px) {
-  .ghl-review-widget-shell { --ghl-widget-header-crop: 254px; }
   .ghl-review-widget-shell,
   .ghl-review-widget-mount,
   .ghl-review-widget-mount iframe,
-  .ghl-review-widget-mount .lc_reviews_widget { min-height: 420px; }
+  .ghl-review-widget-mount .lc_reviews_widget { min-height: 520px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
