@@ -1203,6 +1203,57 @@ button { color: inherit; }
 
 .reviews { background: #eceff2; }
 .review-card { border-color: #d2d9de; }
+
+/* Homepage v1.18 — GoHighLevel review-widget integration target */
+.ghl-review-widget-shell {
+  position: relative;
+  min-height: 360px;
+  overflow: hidden;
+  border: 1px solid #d8e3eb;
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: 0 18px 50px rgb(12 43 70 / .09);
+}
+.ghl-review-widget-mount {
+  min-height: 360px;
+  width: 100%;
+  overflow: hidden;
+}
+.ghl-review-widget-mount:empty {
+  background:
+    linear-gradient(90deg, transparent, rgb(255 255 255 / .75), transparent) -180px 0 / 180px 100% no-repeat,
+    linear-gradient(#edf2f6 0 0) 38px 52px / min(240px, 42%) 18px no-repeat,
+    linear-gradient(#f1f5f8 0 0) 38px 94px / calc(100% - 76px) 16px no-repeat,
+    linear-gradient(#f1f5f8 0 0) 38px 126px / calc(100% - 120px) 16px no-repeat,
+    linear-gradient(#f1f5f8 0 0) 38px 158px / calc(100% - 180px) 16px no-repeat,
+    #fff;
+  animation: ghlWidgetLoading 1.5s ease-in-out infinite;
+}
+.ghl-review-widget-mount iframe,
+.ghl-review-widget-mount .lc_reviews_widget {
+  display: block;
+  min-width: 100%;
+  width: 100%;
+  min-height: 360px;
+  border: 0;
+}
+.ghl-review-widget-noscript { margin: 0; padding: 24px 38px; color: #607181; font-size: 16px; }
+
+@keyframes ghlWidgetLoading {
+  from { background-position: -180px 0, 38px 52px, 38px 94px, 38px 126px, 38px 158px, 0 0; }
+  to { background-position: calc(100% + 180px) 0, 38px 52px, 38px 94px, 38px 126px, 38px 158px, 0 0; }
+}
+
+@media (max-width: 600px) {
+  .ghl-review-widget-shell,
+  .ghl-review-widget-mount,
+  .ghl-review-widget-mount iframe,
+  .ghl-review-widget-mount .lc_reviews_widget { min-height: 420px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ghl-review-widget-mount:empty { animation: none; }
+}
 .faq,
 .request { background: var(--silver-50); }
 
